@@ -1,0 +1,6 @@
+{
+  "name": "ScriptGuard AI",
+  "description": "AI-Powered Script Continuity and Narrative Consistency Analysis System using Retrieval-Augmented Generation (RAG).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
